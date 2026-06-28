@@ -1462,6 +1462,8 @@ vendor/grammars/wollok-sublime:
 - source.wollok
 vendor/grammars/xc.tmbundle:
 - source.xc
+ScriptSharp:
+- source.scriptsharp
 vendor/grammars/xmake-lua.tmbundle:
 - source.xmake
 vendor/grammars/xml.tmbundle:

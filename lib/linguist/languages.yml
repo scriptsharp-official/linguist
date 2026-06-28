@@ -9450,3 +9450,11 @@ xBase:
   tm_scope: source.harbour
   ace_mode: text
   language_id: 421
+ScriptSharp:
+  type: programming
+  color: "#FF4F4F"
+  extensions:
+  - ".script#"
+  tm_scope: source.scriptsharp
+  ace_mode: text
+  language_id: 176492393
